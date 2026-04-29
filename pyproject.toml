@@ -1,0 +1,9 @@
+[project]
+name = "dovecot-maildir-decrypt"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "asn1==2.7.1",
+    "cryptography<49",
+    "lz4>=4.4.5",
+]
